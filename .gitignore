@@ -1,22 +1,28 @@
-### AL ###
-#Template for AL projects for Dynamics 365 Business Central
-#launch.json folder
-.vscode/
-#Cache folder
-.alcache/
-#Symbols folder
-.alpackages/
-#Snapshots folder
-.snapshots/
-#Testing Output folder
-.output/
-#Extension App-file
-*.app
-#Rapid Application Development File
-rad.json
-#Translation Base-file
-*.g.xlf
-#License-file
-*.flf
-#Test results file
-TestResults.xml
+src/config.json
+src/.env
+plan.md
+STT test/ЛР-01.mp4
+STT test/Whisper.dll
+STT test/WhisperDesktop.exe
+src/output/20260408_093922_Test1/Test1_anki.csv
+src/output/20260408_093922_Test1/Test1.md
+STT test/lz4.txt
+STT test/ggml-medium.bin
+STT test/ggml-base.bin
+STT test/ЛР-01.txt
+STT test/ЛР-02.mp4
+src/__pycache__/config.cpython-313.pyc
+src/__pycache__/exporter.cpython-313.pyc
+src/__pycache__/models.cpython-313.pyc
+src/__pycache__/parser.cpython-313.pyc
+src/__pycache__/processor.cpython-313.pyc
+src/__pycache__/transcript.cpython-313.pyc
+src/output/20260408_093922_Test1/Test1_processed.txt
+src/output/20260409_115947_YouTube_Video_MOa7ulhNYc0/YouTube_Video_MOa7ulhNYc0_processed.txt
+src/output/20260409_120254_YouTube_Video_-6cnnNlAvNk/YouTube_Video_-6cnnNlAvNk_processed.txt
+src/output/20260409_115558_YouTube_Video_PQBX-ev5q2k/YouTube_Video_PQBX-ev5q2k_processed.txt
+src/output/20260409_115507_YouTube_Video_t047Hseyj_k/YouTube_Video_t047Hseyj_k_processed.txt
+src/output/20260409_115329_YouTube_Video_xYgfW8cIbMA/YouTube_Video_xYgfW8cIbMA_processed.txt
+src/output/20260409_115252_YouTube_Video_gvgBUY8iNO4/YouTube_Video_gvgBUY8iNO4_processed.txt
+src/output/20260409_114848_YouTube_Video_xYgfW8cIbMA/YouTube_Video_xYgfW8cIbMA_processed.txt
+.gitignore
